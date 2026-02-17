@@ -1,0 +1,466 @@
+# AgentProof LLM Cost Database
+# Prices are in USD per 1,000,000 tokens
+# Format: model-id: { provider, prompt, completion }
+# Community contributions welcome — submit a PR to add models!
+# Last updated: 2026-02-17
+
+# ============================================================
+# OpenAI
+# ============================================================
+
+gpt-4o:
+  provider: openai
+  prompt: 2.50
+  completion: 10.00
+
+gpt-4o-mini:
+  provider: openai
+  prompt: 0.15
+  completion: 0.60
+
+gpt-4o-2024-11-20:
+  provider: openai
+  prompt: 2.50
+  completion: 10.00
+
+gpt-4o-2024-08-06:
+  provider: openai
+  prompt: 2.50
+  completion: 10.00
+
+gpt-4o-2024-05-13:
+  provider: openai
+  prompt: 5.00
+  completion: 15.00
+
+gpt-4o-mini-2024-07-18:
+  provider: openai
+  prompt: 0.15
+  completion: 0.60
+
+gpt-4-turbo:
+  provider: openai
+  prompt: 10.00
+  completion: 30.00
+
+gpt-4-turbo-2024-04-09:
+  provider: openai
+  prompt: 10.00
+  completion: 30.00
+
+gpt-4:
+  provider: openai
+  prompt: 30.00
+  completion: 60.00
+
+gpt-4-32k:
+  provider: openai
+  prompt: 60.00
+  completion: 120.00
+
+gpt-3.5-turbo:
+  provider: openai
+  prompt: 0.50
+  completion: 1.50
+
+gpt-3.5-turbo-0125:
+  provider: openai
+  prompt: 0.50
+  completion: 1.50
+
+o1:
+  provider: openai
+  prompt: 15.00
+  completion: 60.00
+
+o1-mini:
+  provider: openai
+  prompt: 3.00
+  completion: 12.00
+
+o1-preview:
+  provider: openai
+  prompt: 15.00
+  completion: 60.00
+
+o3:
+  provider: openai
+  prompt: 10.00
+  completion: 40.00
+
+o3-mini:
+  provider: openai
+  prompt: 1.10
+  completion: 4.40
+
+o4-mini:
+  provider: openai
+  prompt: 1.10
+  completion: 4.40
+
+gpt-4.1:
+  provider: openai
+  prompt: 2.00
+  completion: 8.00
+
+gpt-4.1-mini:
+  provider: openai
+  prompt: 0.40
+  completion: 1.60
+
+gpt-4.1-nano:
+  provider: openai
+  prompt: 0.10
+  completion: 0.40
+
+gpt-4.5-preview:
+  provider: openai
+  prompt: 75.00
+  completion: 150.00
+
+# ============================================================
+# Anthropic
+# ============================================================
+
+claude-opus-4-6:
+  provider: anthropic
+  prompt: 15.00
+  completion: 75.00
+
+claude-sonnet-4-5-20250929:
+  provider: anthropic
+  prompt: 3.00
+  completion: 15.00
+
+claude-haiku-4-5-20251001:
+  provider: anthropic
+  prompt: 0.80
+  completion: 4.00
+
+claude-3-5-sonnet-20241022:
+  provider: anthropic
+  prompt: 3.00
+  completion: 15.00
+
+claude-3-5-sonnet-20240620:
+  provider: anthropic
+  prompt: 3.00
+  completion: 15.00
+
+claude-3-5-haiku-20241022:
+  provider: anthropic
+  prompt: 0.80
+  completion: 4.00
+
+claude-3-opus-20240229:
+  provider: anthropic
+  prompt: 15.00
+  completion: 75.00
+
+claude-3-sonnet-20240229:
+  provider: anthropic
+  prompt: 3.00
+  completion: 15.00
+
+claude-3-haiku-20240307:
+  provider: anthropic
+  prompt: 0.25
+  completion: 1.25
+
+# ============================================================
+# Google
+# ============================================================
+
+gemini-2.0-flash:
+  provider: google
+  prompt: 0.10
+  completion: 0.40
+
+gemini-2.0-flash-lite:
+  provider: google
+  prompt: 0.075
+  completion: 0.30
+
+gemini-1.5-pro:
+  provider: google
+  prompt: 1.25
+  completion: 5.00
+
+gemini-1.5-flash:
+  provider: google
+  prompt: 0.075
+  completion: 0.30
+
+gemini-1.5-flash-8b:
+  provider: google
+  prompt: 0.0375
+  completion: 0.15
+
+gemini-2.5-pro:
+  provider: google
+  prompt: 1.25
+  completion: 10.00
+
+gemini-2.5-flash:
+  provider: google
+  prompt: 0.15
+  completion: 0.60
+
+# ============================================================
+# Meta (via various providers)
+# ============================================================
+
+llama-3.3-70b:
+  provider: meta
+  prompt: 0.60
+  completion: 0.60
+
+llama-3.1-405b:
+  provider: meta
+  prompt: 3.00
+  completion: 3.00
+
+llama-3.1-70b:
+  provider: meta
+  prompt: 0.60
+  completion: 0.60
+
+llama-3.1-8b:
+  provider: meta
+  prompt: 0.05
+  completion: 0.05
+
+llama-3-70b:
+  provider: meta
+  prompt: 0.60
+  completion: 0.60
+
+llama-3-8b:
+  provider: meta
+  prompt: 0.05
+  completion: 0.05
+
+llama-4-scout:
+  provider: meta
+  prompt: 0.15
+  completion: 0.60
+
+llama-4-maverick:
+  provider: meta
+  prompt: 0.30
+  completion: 0.90
+
+# ============================================================
+# Mistral
+# ============================================================
+
+mistral-large:
+  provider: mistral
+  prompt: 2.00
+  completion: 6.00
+
+mistral-medium:
+  provider: mistral
+  prompt: 2.70
+  completion: 8.10
+
+mistral-small:
+  provider: mistral
+  prompt: 0.20
+  completion: 0.60
+
+mistral-nemo:
+  provider: mistral
+  prompt: 0.15
+  completion: 0.15
+
+codestral:
+  provider: mistral
+  prompt: 0.30
+  completion: 0.90
+
+pixtral-large:
+  provider: mistral
+  prompt: 2.00
+  completion: 6.00
+
+ministral-8b:
+  provider: mistral
+  prompt: 0.10
+  completion: 0.10
+
+# ============================================================
+# Cohere
+# ============================================================
+
+command-r-plus:
+  provider: cohere
+  prompt: 2.50
+  completion: 10.00
+
+command-r:
+  provider: cohere
+  prompt: 0.15
+  completion: 0.60
+
+command-a:
+  provider: cohere
+  prompt: 2.50
+  completion: 10.00
+
+# ============================================================
+# Amazon
+# ============================================================
+
+nova-pro:
+  provider: amazon
+  prompt: 0.80
+  completion: 3.20
+
+nova-lite:
+  provider: amazon
+  prompt: 0.06
+  completion: 0.24
+
+nova-micro:
+  provider: amazon
+  prompt: 0.035
+  completion: 0.14
+
+# ============================================================
+# xAI
+# ============================================================
+
+grok-2:
+  provider: xai
+  prompt: 2.00
+  completion: 10.00
+
+grok-3:
+  provider: xai
+  prompt: 3.00
+  completion: 15.00
+
+grok-3-mini:
+  provider: xai
+  prompt: 0.30
+  completion: 0.50
+
+# ============================================================
+# DeepSeek
+# ============================================================
+
+deepseek-chat:
+  provider: deepseek
+  prompt: 0.14
+  completion: 0.28
+
+deepseek-reasoner:
+  provider: deepseek
+  prompt: 0.55
+  completion: 2.19
+
+deepseek-v3:
+  provider: deepseek
+  prompt: 0.27
+  completion: 1.10
+
+# ============================================================
+# Alibaba
+# ============================================================
+
+qwen-max:
+  provider: alibaba
+  prompt: 1.60
+  completion: 6.40
+
+qwen-plus:
+  provider: alibaba
+  prompt: 0.40
+  completion: 1.20
+
+qwen-turbo:
+  provider: alibaba
+  prompt: 0.05
+  completion: 0.15
+
+qwen-2.5-72b:
+  provider: alibaba
+  prompt: 0.60
+  completion: 0.60
+
+# ============================================================
+# Perplexity
+# ============================================================
+
+sonar-pro:
+  provider: perplexity
+  prompt: 3.00
+  completion: 15.00
+
+sonar:
+  provider: perplexity
+  prompt: 1.00
+  completion: 1.00
+
+sonar-reasoning-pro:
+  provider: perplexity
+  prompt: 2.00
+  completion: 8.00
+
+sonar-reasoning:
+  provider: perplexity
+  prompt: 1.00
+  completion: 5.00
+
+# ============================================================
+# AI21
+# ============================================================
+
+jamba-1.5-large:
+  provider: ai21
+  prompt: 2.00
+  completion: 8.00
+
+jamba-1.5-mini:
+  provider: ai21
+  prompt: 0.20
+  completion: 0.40
+
+# ============================================================
+# Together AI hosted models
+# ============================================================
+
+databricks-dbrx:
+  provider: databricks
+  prompt: 0.60
+  completion: 0.60
+
+phi-4:
+  provider: microsoft
+  prompt: 0.07
+  completion: 0.14
+
+phi-3-medium:
+  provider: microsoft
+  prompt: 0.14
+  completion: 0.14
+
+# ============================================================
+# Groq hosted (pricing varies)
+# ============================================================
+
+groq-llama-3.3-70b:
+  provider: groq
+  prompt: 0.59
+  completion: 0.79
+
+groq-llama-3.1-8b:
+  provider: groq
+  prompt: 0.05
+  completion: 0.08
+
+groq-gemma-2-9b:
+  provider: groq
+  prompt: 0.20
+  completion: 0.20

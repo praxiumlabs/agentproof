@@ -1,0 +1,96 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agentproof"
+version = "0.1.0"
+description = "pytest-based behavioral testing framework for AI agents"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Sarak Dahal", email = "dahal9sarak@gmail.com" },
+]
+keywords = [
+    "ai",
+    "agents",
+    "testing",
+    "pytest",
+    "behavioral-testing",
+    "llm",
+    "observability",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Framework :: Pytest",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Testing",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Typing :: Typed",
+]
+dependencies = [
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+langchain = ["langchain-core>=0.1"]
+crewai = ["crewai>=0.1"]
+openai = ["openai>=1.0"]
+otel = ["opentelemetry-api>=1.0", "opentelemetry-sdk>=1.0"]
+all = [
+    "langchain-core>=0.1",
+    "crewai>=0.1",
+    "openai>=1.0",
+    "opentelemetry-api>=1.0",
+    "opentelemetry-sdk>=1.0",
+]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "ruff>=0.1",
+    "mypy>=1.0",
+]
+
+[project.entry-points.pytest11]
+agentproof = "agentproof.plugin"
+
+[project.urls]
+Homepage = "https://sarakdahal.com"
+Documentation = "https://github.com/praxiumlabs/agentproof#readme"
+Repository = "https://github.com/praxiumlabs/agentproof"
+Issues = "https://github.com/praxiumlabs/agentproof/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["agentproof"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "agentproof/",
+    "LICENSE",
+    "README.md",
+    "pyproject.toml",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
